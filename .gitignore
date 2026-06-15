@@ -1,0 +1,18 @@
+# Datasets e imágenes médicas
+*.dcm
+*.png
+*.jpg
+*.jpeg
+data/
+dataset/
+images/
+
+# Modelos y entornos virtuales
+venv/
+env/
+.env
+*.pkl
+*.h5
+
+# Temporales de Jupyter
+.ipynb_checkpoints/
