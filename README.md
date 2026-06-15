@@ -9,14 +9,14 @@ This repository tackles the complex challenge of medical image classification. B
 
 ## Repository Architecture
 
-### 1. Feature Extraction & SVM Optimization (proyecto2.ipynb)
+### 1. proyecto2.ipynb
 Focuses on traditional computer vision workflows and mathematical boundary optimization.
 * **Preprocessing:** Image standardization and vectorization using PIL and numpy.
 * **Dimensionality Reduction:** Implementation of Principal Component Analysis (PCA) to isolate critical variance, remove noise, and reduce computational overhead.
 * **Modeling:** Support Vector Machine (SVC) classification.
 * **Optimization:** Exhaustive hyperparameter tuning across multiple kernels (Linear, RBF), C regularization parameters, and gamma scales to maximize diagnostic accuracy.
 
-### 2. Deep Learning & Medical Format Processing (proyecto3.ipynb)
+### 2. proyecto3.ipynb
 Focuses on handling clinical data formats and implementing artificial neural networks.
 * **Medical Format Parsing:** Reading, decoding, and extracting metadata/pixel arrays from raw .dcm files using pydicom.
 * **Advanced Preprocessing:** Pixel normalization and standardization for medical-grade machine learning inputs.
